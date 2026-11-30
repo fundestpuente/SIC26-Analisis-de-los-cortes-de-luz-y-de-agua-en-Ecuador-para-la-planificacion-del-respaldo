@@ -8,11 +8,11 @@ Sección: EC...
 ---
 
 ## 👥 Integrantes del Grupo
--
--
--
--
--
+- María José Samaniego
+-Alexander Colta
+-Adrián Montoya
+-Fernando Oliva
+-César Vallejo
 
 ---
 
