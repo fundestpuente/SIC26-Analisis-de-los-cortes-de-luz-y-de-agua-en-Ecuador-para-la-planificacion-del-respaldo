@@ -1,0 +1,222 @@
+﻿provincia,canton,total_hogares,porcentaje_red_publica,region,empresa_distribuidora,riesgo_agua_por_apagon
+Azuay,Camilo Ponce Enríquez,6913,88.98,Sierra,CNEL-El Oro,Bajo
+Azuay,Chordeleg,3735,93.97,Sierra,E.E. Centro Sur,Bajo
+Azuay,Cuenca,183194,97.06,Sierra,E.E. Centro Sur,Alto
+Azuay,El Pan,946,85.55,Sierra,E.E. Centro Sur,Bajo
+Azuay,Girón,3882,91.46,Sierra,E.E. Centro Sur,Bajo
+Azuay,Guachapala,1152,94.96,Sierra,E.E. Centro Sur,Bajo
+Azuay,Gualaceo,12770,93.36,Sierra,E.E. Centro Sur,Bajo
+Azuay,Nabón,4549,89.34,Sierra,E.E. Centro Sur,Bajo
+Azuay,Oña,1204,86.13,Sierra,E.E. Centro Sur,Bajo
+Azuay,Paute,8314,90.49,Sierra,E.E. Centro Sur,Bajo
+Azuay,Pucará,3037,78.44,Sierra,E.E. Centro Sur,Medio
+Azuay,San Fernando,1193,87.57,Sierra,E.E. Centro Sur,Bajo
+Azuay,Santa Isabel,6616,83.94,Sierra,E.E. Centro Sur,Medio
+Azuay,Sevilla de Oro,1467,88.38,Sierra,E.E. Centro Sur,Bajo
+Azuay,Sígsig,7895,90.55,Sierra,E.E. Centro Sur,Bajo
+Bolívar,Caluma,5061,75.48,Sierra,CNEL-Bolívar,Medio
+Bolívar,Chillanes,6500,51.74,Sierra,CNEL-Bolívar,Alto
+Bolívar,Chimbo,4849,68.0,Sierra,CNEL-Bolívar,Medio
+Bolívar,Echeandía,4836,79.56,Sierra,CNEL-Bolívar,Medio
+Bolívar,Guaranda,30890,80.12,Sierra,CNEL-Bolívar,Medio
+Bolívar,Las Naves,2340,59.8,Sierra,CNEL-Bolívar,Alto
+Bolívar,San Miguel,8952,68.24,Sierra,CNEL-Bolívar,Medio
+Cañar,Azogues,22980,93.27,Sierra,E.E. Azogues,Bajo
+Cañar,Biblián,5814,92.37,Sierra,E.E. Centro Sur,Bajo
+Cañar,Cañar,15622,86.56,Sierra,E.E. Centro Sur,Bajo
+Cañar,Déleg,2017,94.48,Sierra,E.E. Centro Sur,Bajo
+Cañar,El Tambo,2832,96.27,Sierra,E.E. Centro Sur,Bajo
+Cañar,La Troncal,18871,77.79,Sierra,CNEL-Milagro,Medio
+Cañar,Suscal,1535,92.78,Sierra,E.E. Centro Sur,Bajo
+Carchi,Bolívar,5230,96.88,Sierra,E.E. Norte,Bajo
+Carchi,Espejo,4440,94.11,Sierra,E.E. Norte,Bajo
+Carchi,Mira,4162,81.22,Sierra,E.E. Norte,Medio
+Carchi,Montúfar,9216,97.91,Sierra,E.E. Norte,Bajo
+Carchi,San Pedro de Huaca,2452,98.53,Sierra,E.E. Norte,Bajo
+Carchi,Tulcán,28216,93.52,Sierra,E.E. Norte,Bajo
+Chimborazo,Alausí,11421,81.52,Sierra,E.E. Riobamba,Medio
+Chimborazo,Chambo,4005,93.85,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Chunchi,3376,76.72,Sierra,E.E. Riobamba,Medio
+Chimborazo,Colta,10630,89.31,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Cumandá,5160,85.47,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Guamote,10464,89.29,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Guano,14896,93.74,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Pallatanga,3633,64.11,Sierra,E.E. Riobamba,Medio
+Chimborazo,Penipe,2423,96.22,Sierra,E.E. Riobamba,Bajo
+Chimborazo,Riobamba,83387,94.8,Sierra,E.E. Riobamba,Bajo
+Cotopaxi,La Maná,16879,83.46,Sierra,E.E. Cotopaxi,Medio
+Cotopaxi,Latacunga,62218,95.94,Sierra,E.E. Cotopaxi,Bajo
+Cotopaxi,Pangua,7098,51.82,Sierra,E.E. Cotopaxi,Alto
+Cotopaxi,Pujilí,20414,81.89,Sierra,E.E. Cotopaxi,Medio
+Cotopaxi,Salcedo,20404,91.53,Sierra,E.E. Cotopaxi,Bajo
+Cotopaxi,Saquisilí,6714,95.44,Sierra,E.E. Cotopaxi,Bajo
+Cotopaxi,Sigchos,5635,65.41,Sierra,E.E. Cotopaxi,Medio
+El Oro,Arenillas,10292,93.63,Costa,CNEL-El Oro,Bajo
+El Oro,Atahualpa,1987,75.03,Costa,CNEL-El Oro,Medio
+El Oro,Balsas,2432,80.45,Costa,CNEL-El Oro,Medio
+El Oro,Chilla,804,71.89,Costa,CNEL-El Oro,Medio
+El Oro,El Guabo,17723,81.8,Costa,CNEL-El Oro,Medio
+El Oro,Huaquillas,17547,97.69,Costa,CNEL-El Oro,Bajo
+El Oro,Las Lajas,1891,86.16,Costa,CNEL-El Oro,Bajo
+El Oro,Machala,93305,91.6,Costa,CNEL-El Oro,Alto
+El Oro,Marcabelí,2147,93.22,Costa,CNEL-El Oro,Bajo
+El Oro,Pasaje,26489,91.16,Costa,CNEL-El Oro,Bajo
+El Oro,Piñas,9562,85.33,Costa,CNEL-El Oro,Bajo
+El Oro,Portovelo,4371,89.41,Costa,CNEL-El Oro,Bajo
+El Oro,Santa Rosa,25150,95.16,Costa,CNEL-El Oro,Bajo
+El Oro,Zaruma,7927,73.06,Costa,CNEL-El Oro,Medio
+Esmeraldas,Atacames,15370,74.76,Costa,CNEL-Esmeraldas,Medio
+Esmeraldas,Eloy Alfaro,13281,29.46,Costa,CNEL-Esmeraldas,Alto
+Esmeraldas,Esmeraldas,62323,87.48,Costa,CNEL-Esmeraldas,Alto
+Esmeraldas,Muisne,11363,33.78,Costa,CNEL-Esmeraldas,Alto
+Esmeraldas,Quinindé,40730,44.54,Costa,CNEL-Esmeraldas,Alto
+Esmeraldas,Rioverde,9947,39.79,Costa,CNEL-Esmeraldas,Alto
+Esmeraldas,San Lorenzo,13680,67.75,Costa,CNEL-Esmeraldas,Medio
+Galápagos,Isabela,1045,85.58,Insular,E.E. Galápagos,Bajo
+Galápagos,San Cristóbal,2748,96.13,Insular,E.E. Galápagos,Bajo
+Galápagos,Santa Cruz,5925,84.34,Insular,E.E. Galápagos,Medio
+Guayas,Alfredo Baquerizo Moreno (Juján),8424,28.78,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,Balao,7663,83.14,Costa,CNEL-El Oro,Medio
+Guayas,Balzar,18157,54.22,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,Colimes,8468,51.13,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,Coronel Marcelino Maridueña,4093,69.85,Costa,CNEL-Milagro,Medio
+Guayas,Daule,68414,80.8,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Durán,90145,58.01,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,El Empalme,24373,57.54,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,El Triunfo,18065,74.45,Costa,CNEL-Milagro,Medio
+Guayas,General Antonio Elizalde,3769,73.95,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Guayaquil,810592,93.66,Costa,CNEL-Guayaquil,Alto
+Guayas,Isidro Ayora,4442,67.45,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Lomas de Sargentillo,6813,73.55,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Milagro,61309,80.81,Costa,CNEL-Milagro,Medio
+Guayas,Naranjal,25305,74.94,Costa,CNEL-Milagro,Medio
+Guayas,Naranjito,13956,82.47,Costa,CNEL-Milagro,Medio
+Guayas,Nobol,7152,91.03,Costa,CNEL-Guayas Los Ríos,Bajo
+Guayas,Palestina,5830,60.61,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Pedro Carbo,17153,72.42,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Playas,16868,88.17,Costa,CNEL-Guayas Los Ríos,Bajo
+Guayas,Salitre,19481,32.74,Costa,CNEL-Guayas Los Ríos,Alto
+Guayas,Samborondón,32323,88.06,Costa,CNEL-Guayas Los Ríos,Bajo
+Guayas,San Jacinto de Yaguachi,22803,70.56,Costa,CNEL-Milagro,Medio
+Guayas,Santa Lucía,13959,62.46,Costa,CNEL-Guayas Los Ríos,Medio
+Guayas,Simón Bolívar,9606,49.22,Costa,CNEL-Milagro,Alto
+Imbabura,Antonio Ante,15824,98.85,Sierra,E.E. Norte,Bajo
+Imbabura,Cotacachi,15745,77.28,Sierra,E.E. Norte,Medio
+Imbabura,Ibarra,67741,97.98,Sierra,E.E. Norte,Bajo
+Imbabura,Otavalo,32224,97.4,Sierra,E.E. Norte,Bajo
+Imbabura,Pimampiro,4427,96.48,Sierra,E.E. Norte,Bajo
+Imbabura,San Miguel de Urcuquí,5541,92.49,Sierra,E.E. Norte,Bajo
+Loja,Calvas,7789,87.65,Sierra,E.E. Sur,Bajo
+Loja,Catamayo,10798,94.02,Sierra,E.E. Sur,Bajo
+Loja,Celica,4273,74.94,Sierra,E.E. Sur,Medio
+Loja,Chaguarpamba,2355,70.8,Sierra,E.E. Sur,Medio
+Loja,Espíndola,4410,70.61,Sierra,E.E. Sur,Medio
+Loja,Gonzanamá,4184,76.7,Sierra,E.E. Sur,Medio
+Loja,Loja,75654,94.74,Sierra,E.E. Sur,Alto
+Loja,Macará,5616,84.91,Sierra,E.E. Sur,Medio
+Loja,Olmedo,1389,74.64,Sierra,E.E. Sur,Medio
+Loja,Paltas,7133,75.41,Sierra,E.E. Sur,Medio
+Loja,Pindal,3079,75.6,Sierra,E.E. Sur,Medio
+Loja,Puyango,5113,79.33,Sierra,E.E. Sur,Medio
+Loja,Quilanga,1351,90.3,Sierra,E.E. Sur,Bajo
+Loja,Saraguro,8897,85.12,Sierra,E.E. Sur,Bajo
+Loja,Sozoranga,2051,55.82,Sierra,E.E. Sur,Alto
+Loja,Zapotillo,4670,85.7,Sierra,E.E. Sur,Bajo
+Los Ríos,Baba,14709,56.9,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Babahoyo,57754,72.6,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Buena Fe,21953,86.84,Costa,CNEL-Los Ríos,Bajo
+Los Ríos,Mocache,13250,54.48,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Montalvo,9205,69.97,Costa,CNEL-Los Ríos,Medio
+Los Ríos,Palenque,7808,37.25,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Puebloviejo,12809,63.69,Costa,CNEL-Los Ríos,Medio
+Los Ríos,Quevedo,63718,75.61,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Quinsaloma,6172,39.52,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Urdaneta,10657,43.6,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Valencia,15304,29.67,Costa,CNEL-Los Ríos,Alto
+Los Ríos,Ventanas,23379,60.88,Costa,CNEL-Los Ríos,Medio
+Los Ríos,Vinces,25453,49.07,Costa,CNEL-Los Ríos,Alto
+Manabí,24 de Mayo,9952,31.24,Costa,CNEL-Manabí,Alto
+Manabí,Bolívar,12842,34.35,Costa,CNEL-Manabí,Alto
+Manabí,Chone,41006,45.08,Costa,CNEL-Manabí,Alto
+Manabí,El Carmen,36318,52.17,Costa,CNEL-Sto. Domingo,Alto
+Manabí,Flavio Alfaro,8528,27.91,Costa,CNEL-Manabí,Alto
+Manabí,Jama,5222,61.7,Costa,CNEL-Manabí,Medio
+Manabí,Jaramijó,8707,67.96,Costa,CNEL-Manabí,Medio
+Manabí,Jipijapa,23523,59.65,Costa,CNEL-Manabí,Alto
+Manabí,Junín,6877,44.49,Costa,CNEL-Manabí,Alto
+Manabí,Manta,80868,91.22,Costa,CNEL-Manabí,Alto
+Manabí,Montecristi,29469,34.89,Costa,CNEL-Manabí,Alto
+Manabí,Olmedo,3211,19.36,Costa,CNEL-Manabí,Alto
+Manabí,Paján,13767,22.26,Costa,CNEL-Manabí,Alto
+Manabí,Pedernales,20484,45.5,Costa,CNEL-Manabí,Alto
+Manabí,Pichincha,9259,28.73,Costa,CNEL-Manabí,Alto
+Manabí,Portoviejo,96613,77.11,Costa,CNEL-Manabí,Alto
+Manabí,Puerto López,7348,73.49,Costa,CNEL-Manabí,Medio
+Manabí,Rocafuerte,13232,80.39,Costa,CNEL-Manabí,Medio
+Manabí,San Vicente,8587,53.83,Costa,CNEL-Manabí,Alto
+Manabí,Santa Ana,15022,43.64,Costa,CNEL-Manabí,Alto
+Manabí,Sucre,20118,56.3,Costa,CNEL-Manabí,Alto
+Manabí,Tosagua,13502,70.93,Costa,CNEL-Manabí,Medio
+Morona Santiago,Gualaquiza,6557,69.76,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Huamboya,2616,54.86,Amazonía,E.E. Centro Sur,Alto
+Morona Santiago,Limón Indanza,2861,73.18,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Logroño,1838,74.89,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Morona,15716,81.47,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Pablo Sexto,630,91.72,Amazonía,E.E. Centro Sur,Bajo
+Morona Santiago,Palora,3540,75.36,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,San Juan Bosco,1214,64.93,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Santiago,2845,76.7,Amazonía,E.E. Centro Sur,Medio
+Morona Santiago,Sucúa,6772,87.52,Amazonía,E.E. Centro Sur,Bajo
+Morona Santiago,Taisha,5575,20.9,Amazonía,E.E. Centro Sur,Alto
+Morona Santiago,Tiwintza,2289,41.83,Amazonía,E.E. Centro Sur,Alto
+Napo,Archidona,7835,77.39,Amazonía,E.E. Ambato,Medio
+Napo,Carlos Julio Arosemena Tola,1230,79.35,Amazonía,E.E. Ambato,Medio
+Napo,El Chaco,2846,87.04,Amazonía,E.E. Ambato,Bajo
+Napo,Quijos,2010,79.56,Amazonía,E.E. Ambato,Medio
+Napo,Tena,21694,76.2,Amazonía,E.E. Ambato,Medio
+Orellana,Aguarico,1665,74.04,Amazonía,CNEL-Sucumbíos,Medio
+Orellana,Francisco de Orellana,26981,69.04,Amazonía,CNEL-Sucumbíos,Medio
+Orellana,La Joya de los Sachas,15220,40.7,Amazonía,CNEL-Sucumbíos,Alto
+Orellana,Loreto,6977,41.93,Amazonía,CNEL-Sucumbíos,Alto
+Pastaza,Arajuno,2019,55.98,Amazonía,E.E. Ambato,Alto
+Pastaza,Mera,4409,73.45,Amazonía,E.E. Ambato,Medio
+Pastaza,Pastaza,23679,78.81,Amazonía,E.E. Ambato,Medio
+Pastaza,Santa Clara,1276,86.99,Amazonía,E.E. Ambato,Bajo
+Pichincha,Cayambe,30040,97.44,Sierra,E.E. Norte,Bajo
+Pichincha,Distrito Metropolitano de Quito,873512,98.94,Sierra,E.E. Quito,Alto
+Pichincha,Mejía,29426,94.33,Sierra,E.E. Quito,Bajo
+Pichincha,Pedro Moncayo,11542,98.23,Sierra,E.E. Norte,Bajo
+Pichincha,Pedro Vicente Maldonado,4737,71.58,Sierra,CNEL-Sto. Domingo,Medio
+Pichincha,Puerto Quito,7693,50.21,Sierra,CNEL-Sto. Domingo,Alto
+Pichincha,Rumiñahui,33585,99.07,Sierra,E.E. Quito,Bajo
+Pichincha,San Miguel de los Bancos,4064,78.53,Sierra,CNEL-Sto. Domingo,Medio
+Santa Elena,La Libertad,30645,95.84,Costa,CNEL-Sta. Elena,Alto
+Santa Elena,Salinas,24395,93.72,Costa,CNEL-Sta. Elena,Alto
+Santa Elena,Santa Elena,50892,89.14,Costa,CNEL-Sta. Elena,Alto
+Santo Domingo de los Tsáchilas,La Concordia,15577,59.84,Costa,CNEL-Sto. Domingo,Alto
+Santo Domingo de los Tsáchilas,Santo Domingo,137712,75.99,Costa,CNEL-Sto. Domingo,Alto
+Sucumbíos,Cascales,3282,67.07,Amazonía,CNEL-Sucumbíos,Medio
+Sucumbíos,Cuyabeno,2588,59.39,Amazonía,CNEL-Sucumbíos,Alto
+Sucumbíos,Gonzalo Pizarro,2940,77.9,Amazonía,CNEL-Sucumbíos,Medio
+Sucumbíos,Lago Agrio,32006,67.46,Amazonía,CNEL-Sucumbíos,Medio
+Sucumbíos,Putumayo,2543,38.31,Amazonía,CNEL-Sucumbíos,Alto
+Sucumbíos,Shushufindi,14695,65.26,Amazonía,CNEL-Sucumbíos,Medio
+Sucumbíos,Sucumbíos,1029,83.3,Amazonía,CNEL-Sucumbíos,Medio
+Tungurahua,Ambato,115812,97.62,Sierra,E.E. Ambato,Alto
+Tungurahua,Baños de Agua Santa,7036,92.97,Sierra,E.E. Ambato,Bajo
+Tungurahua,Cevallos,3335,98.64,Sierra,E.E. Ambato,Bajo
+Tungurahua,Mocha,2373,98.14,Sierra,E.E. Ambato,Bajo
+Tungurahua,Patate,4437,96.18,Sierra,E.E. Ambato,Bajo
+Tungurahua,Quero,6290,95.81,Sierra,E.E. Ambato,Bajo
+Tungurahua,San Pedro de Pelileo,19179,95.99,Sierra,E.E. Ambato,Bajo
+Tungurahua,Santiago de Píllaro,13495,97.02,Sierra,E.E. Ambato,Bajo
+Tungurahua,Tisaleo,4270,97.36,Sierra,E.E. Ambato,Bajo
+Zamora Chinchipe,Centinela del Cóndor,2274,75.94,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Chinchipe,3105,67.95,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,El Pangui,3757,78.22,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Nangaritza,1711,72.1,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Palanda,2473,68.46,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Paquisha,1314,75.26,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Yacuambi,1835,69.03,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Yantzaza,6915,84.39,Amazonía,E.E. Sur,Medio
+Zamora Chinchipe,Zamora,9488,82.23,Amazonía,E.E. Sur,Medio
