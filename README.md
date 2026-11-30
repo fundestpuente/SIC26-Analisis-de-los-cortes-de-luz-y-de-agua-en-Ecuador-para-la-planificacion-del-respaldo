@@ -17,7 +17,7 @@ Sección: EC...
 ---
 
 ## 📝 Descripción del Proyecto
-
+Análisis de cortes de luz y agua en Ecuador (2024–2026) y aplicación web en Flask para planificar el respaldo energético (Mochila Dinámica 0/1, tarifas ARCONEL) e hídrico (estándares OMS/ONU, datos INEC 2022) de los hogares, con descarga de plan en PDF
 
 ---
 
