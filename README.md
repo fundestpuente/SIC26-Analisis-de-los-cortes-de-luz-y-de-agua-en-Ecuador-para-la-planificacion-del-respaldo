@@ -1,7 +1,7 @@
 # Análisis de los cortes de luz y de agua en Ecuador · WattPlan
 
 **Proyecto final del módulo de Python · Samsung Innovation Campus · Aula EC-B**
-**Equipo PyCrew:** Adrián Montoya (líder) · María José Samaniego · Fernando Oliva · Alexander Colta Anrango · César Vallejo
+**Equipo PyCrew:** Adrián Montoya · María José Samaniego · Fernando Oliva · Alexander Colta Anrango · César Vallejo
 
 El proyecto analiza datos oficiales de los cortes de luz y de agua en Ecuador (2024–2026), del consumo eléctrico de
 los hogares y del acceso al agua en los 221 cantones. Con ese análisis construimos **WattPlan**, una aplicación web
@@ -125,4 +125,4 @@ WattPlan/
 ## 10. Equipo y créditos
 
 Adrián Montoya · María José Samaniego · Fernando Oliva · Alexander Colta Anrango · César Vallejo
-Fuentes completas en [`docs/FUENTES.md`](docs/FUENTES.md). Cómo subimos el código: [`docs/COMMITS.md`](docs/COMMITS.md).
+Fuentes completas en [`docs/FUENTES.md`](docs/FUENTES.md).
