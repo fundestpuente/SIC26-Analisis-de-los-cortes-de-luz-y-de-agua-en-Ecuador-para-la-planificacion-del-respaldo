@@ -1,0 +1,15 @@
+clave,valor,unidad,descripcion,fuente_url
+horas_sin_luz_2024,691,horas,Horas sin luz en Ecuador entre el 23 de septiembre y el 19 de diciembre de 2024,https://www.eluniverso.com/noticias/economia/fin-apagones-ecuador-crisis-energetica-cuantas-horas-sin-luz-2024-nota/
+dias_cortes_2024,87,días,Días que duró el periodo de racionamientos de 2024 según El Universo,https://www.eluniverso.com/noticias/economia/fin-apagones-ecuador-crisis-energetica-cuantas-horas-sin-luz-2024-nota/
+max_horas_dia_2024,14,horas,Duración máxima de los cortes programados en 2024,https://primicias.ec/economia/horarios-cortes-luz-ecuador-programacion-empresas-electricas-25octubre-81917
+perdidas_bce_2024,1916,millones USD,Pérdidas por los apagones de 2024 estimadas por el Banco Central (-1.4 % del PIB),https://eluniverso.com/noticias/economia/apagones-cortes-de-luz-perdidas-2000-millones-en-2024-ecuador-nota/
+perdida_por_hora,12,millones USD,Pérdida estimada por cada hora sin luz para el sector productivo,https://www.elcomercio.com/actualidad/ecuador/ecuador-millones-dolares-cortes-luz.html
+consumo_promedio_hogar,143.36,kWh/mes,Consumo promedio mensual de electricidad de un hogar en Ecuador,https://primicias.ec/economia/consumo-electricidad-planilla-luz-quito-cnel-78415
+cargo_comercializacion,1.41,USD/mes,Cargo fijo mensual de la tarifa residencial (pliego 2025 CNEL),https://openei.org/IURDB/rate/view/685d697034732a7fdd084a9d
+precio_gasolina_extra,3.12,USD/galón,Gasolina Extra y Ecopaís del 12 de noviembre al 11 de diciembre de 2026,https://www.primicias.ec/economia/precios-gasolinas-diesel-reduccion-cinco-centavos-noviembre-136725/
+deficit_cenace_nov2026,330.65,GWh,Déficit de energía estimado por Cenace para noviembre de 2026,https://www.primicias.ec/economia/cenace-deficit-energia-electrica-estiaje-fenomeno-elnino-ecuador-apagones-129541/
+agua_quito_riesgo,416000,personas,Personas que podían quedarse sin agua en Quito por los cortes de luz (16 % de la población),https://www.expreso.ec/quito/cortes-agua-afectarian-400-000-personas-coe-reune-214579.html
+agua_sectores_bombeo,62,sectores,Sectores de Quito abastecidos por estaciones de bombeo afectados por los apagones,https://www.elcomercio.com/actualidad/quito/declaratoria-emergencia-epmaps-siguiente-razon.html
+agua_guayaquil_pct,15,%,Parte de Guayaquil con cortes de agua por la crisis energética (zonas altas con bombeo eléctrico),https://primicias.ec/noticias/guayaquil/horarios-cortes-luz-agua-18abril
+agua_dotacion_quito,160,L/persona/día,Dotación de agua que asegura Epmaps por habitante (240 L en verano),https://primicias.ec/noticias/quito/cortes-agua-epmaps-calderon-conocoto-plantas
+agua_oms_min,50,L/persona/día,Mínimo del rango OMS/ONU para cubrir necesidades básicas (50 a 100 L),https://static.un.org/spanish/waterforlifedecade/pdf/facts_and_figures_human_right_to_water_spa.pdf
