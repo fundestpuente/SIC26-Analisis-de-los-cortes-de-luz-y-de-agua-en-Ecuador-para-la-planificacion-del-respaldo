@@ -1,0 +1,21 @@
+aparato,potencia_w,prioridad,horas_dia,categoria_uso,consumo_diario_wh,consumo_mensual_kwh,peso_categoria_costa_pct,peso_categoria_sierra_pct,nota,fuente_oficial,apto_bateria,apto_generador,utilidad_0_100,costo_mensual_usd,tipo_fuente
+Equipo medico domiciliario (nebulizador/CPAP),75,1,8.0,Salud y Emergencia,600.0,18.0,21.0,24.0,Prioridad vital en cortes de luz,Estimación propia / Referencia CNEL EP,True,True,100,1.71,estimacion_equipo
+Router Wi-Fi / ONT Fibra Optica,12,1,24.0,Conectividad y Teletrabajo,288.0,8.64,21.0,24.0,Bajo consumo continuo,Referencia CNEL EP / ARCONEL 2025,True,True,82,0.82,oficial
+Foco LED sala y cocina (3 unidades x 10W),30,1,6.0,Iluminacion,180.0,5.4,43.0,55.0,Sustituye incandescentes 60-100W (ahorro >80%),PLANEE 2016-2035 / RTE Ed. 15 (p. 110),True,True,75,0.51,oficial
+Foco LED dormitorios y bano (2 unidades x 10W),20,1,4.0,Iluminacion,80.0,2.4,43.0,55.0,Alta eficiencia luminica LED,PLANEE 2016-2035 / RTE Ed. 15 (p. 115),True,True,65,0.23,oficial
+Refrigeradora domestica eficiente (Clase A),150,1,24.0,Refrigeracion y Alimentos,3600.0,108.0,23.0,14.0,Etiqueta Clase A RTE INEN 035 (ahorro ~350 kWh/anio),RTE Ed. 15 (p. 114) / PLANEE 2016-2035,True,True,90,10.26,oficial
+Cargador de celular y linterna recargable (x2),20,1,3.0,Comunicacion,60.0,1.8,21.0,24.0,Carga rapida bajo voltaje,Referencia CNEL EP / ARCONEL 2025,True,True,70,0.17,oficial
+Laptop / Computador portatil,65,2,6.0,Estudio y Teletrabajo,390.0,11.7,21.0,24.0,Eficiencia superior a PC de escritorio,Referencia CNEL EP / ARCONEL 2025,True,True,60,1.11,oficial
+Ventilador de pedestal,60,2,8.0,Climatizacion,480.0,14.4,13.0,0.0,Alternativa de bajo consumo frente a A/C en Costa,RTE Ed. 15 (p. 110) / Referencia CNEL EP,True,True,50,1.37,oficial
+Olla arrocera electrica,700,2,1.0,Coccion,700.0,21.0,21.0,24.0,Uso puntual diario,Referencia CNEL EP / ARCONEL 2025,False,True,45,2.0,oficial
+Licuadora,400,2,0.5,Coccion,200.0,6.0,21.0,24.0,Uso intermitente de corta duracion,Referencia CNEL EP / ARCONEL 2025,False,True,40,0.57,oficial
+Bomba de agua residencial (1/2 HP),375,2,1.0,Abastecimiento Hidrico,375.0,11.25,21.0,24.0,Clave para cisterna/tanque elevado en cortes,Pliego Tarifario ARCONEL 2025 / Estimación propia,False,True,78,1.07,estimacion_equipo
+Lavadora automatica,500,3,1.5,Lavado y Limpieza,750.0,22.5,21.0,24.0,Etiqueta eficiencia A recomendada,RTE Ed. 15 (p. 115) / Referencia CNEL EP,False,False,15,2.14,oficial
+Televisor LED 43 pulgadas,85,3,4.0,Entretenimiento e Info,340.0,10.2,21.0,24.0,Bajo consumo frente a pantallas antiguas,Referencia CNEL EP / ARCONEL 2025,True,True,30,0.97,oficial
+Decodificador TV / Streaming Box,15,3,4.0,Entretenimiento e Info,60.0,1.8,21.0,24.0,Evitar modo standby prolongado,Referencia CNEL EP / ARCONEL 2025,True,True,25,0.17,oficial
+Cafetera electrica,800,3,0.5,Coccion,400.0,12.0,21.0,24.0,Resistencia termica de uso breve,Referencia CNEL EP / ARCONEL 2025,False,True,25,1.14,oficial
+Cocina de induccion (1 hornilla uso medio),1800,3,1.5,Coccion Eficiente (PEC),2700.0,81.0,21.0,24.0,Incentivo Programa PEC hasta 80 kWh/mes a $0.00-$0.04/kWh,Pliego Tarifario 2025 (Sec. 4.3.2) / RTE Ed. 15,False,False,20,7.7,oficial
+Aire acondicionado Split 12000 BTU,1100,4,6.0,Climatizacion,6600.0,198.0,13.0,0.0,13% del consumo residencial en Costa; reducir con bioclimatica,"RTE Ed. 15 (p. 110, 114) / PLANEE 2016-2035",False,False,10,18.81,oficial
+Horno microondas,1100,4,0.5,Coccion,550.0,16.5,21.0,24.0,Pico alto de potencia por pocos minutos,Referencia CNEL EP / ARCONEL 2025,False,False,15,1.57,oficial
+Plancha de ropa,1200,4,0.5,Lavado y Limpieza,600.0,18.0,21.0,24.0,Resistencia de alto consumo diferible,Referencia CNEL EP / ARCONEL 2025,False,False,10,1.71,oficial
+Ducha electrica,3500,5,0.5,Calentamiento de Agua,1750.0,52.5,0.0,7.0,7% consumo Sierra; sustituible por colector solar termico,"RTE Ed. 15 (p. 110, 115) / Pliego Tarifario 2025",False,False,5,4.99,oficial

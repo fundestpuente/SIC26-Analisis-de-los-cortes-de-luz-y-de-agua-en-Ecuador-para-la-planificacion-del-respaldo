@@ -1,0 +1,316 @@
+{
+  "luz": {
+    "max_horas_dia_2024": 14.0,
+    "fecha_max_2024": "2024-10-25",
+    "horas_pico": [
+      16,
+      17,
+      18
+    ],
+    "mw_tarde_vs_madrugada": 1.99,
+    "horas_desconexion_2025": 1484.0,
+    "top_desconexion_2025": "CNEL Guayas Los Ríos",
+    "top_desconexion_2025_horas": 492.0,
+    "perdidas_nacional_pct": 15.9,
+    "perdidas_max": {
+      "empresa": "CNEL Manabí",
+      "pct": 30.5
+    },
+    "perdidas_por_empresa": {
+      "E.E. Regional Sur": 3.5,
+      "E.E. Galápagos": 3.7,
+      "E.E. Azogues": 5.2,
+      "E.E. Ambato": 6.5,
+      "E.E. Centro Sur": 6.9,
+      "E.E. Quito": 7.0,
+      "E.E. Riobamba": 7.0,
+      "E.E. Cotopaxi": 9.7,
+      "CNEL Sucumbíos": 10.6,
+      "E.E. Norte": 10.7,
+      "CNEL Bolívar": 12.0,
+      "CNEL Santo Domingo": 14.1,
+      "CNEL Milagro": 14.5,
+      "CNEL Guayaquil": 18.2,
+      "CNEL Santa Elena": 18.4,
+      "CNEL Guayas Los Ríos": 20.5,
+      "CNEL El Oro": 21.1,
+      "CNEL Los Ríos": 25.2,
+      "CNEL Esmeraldas": 27.9,
+      "CNEL Manabí": 30.5
+    },
+    "demanda_2025_gwh": 32650.6,
+    "importacion_2025_gwh": 624.3,
+    "autonomia": {
+      "Kit básico": {
+        "BAT-250": 3.1,
+        "BAT-512": 6.7,
+        "BAT-1024": 13.4,
+        "BAT-2048": 26.8,
+        "INV-1200": 8.2
+      },
+      "Kit teletrabajo": {
+        "BAT-250": 1.5,
+        "BAT-512": 3.3,
+        "BAT-1024": 6.5,
+        "BAT-2048": 13.1,
+        "INV-1200": 4.0
+      },
+      "Kit con refrigeradora": {
+        "BAT-250": 0.9,
+        "BAT-512": 2.0,
+        "BAT-1024": 3.9,
+        "BAT-2048": 7.8,
+        "INV-1200": 2.4
+      }
+    },
+    "cargas_kit_w": {
+      "Kit básico": 62.0,
+      "Kit con refrigeradora": 212.0,
+      "Kit teletrabajo": 127.0
+    },
+    "mochila": {
+      "capacidad_wh": 829.4,
+      "horas_corte": 8,
+      "programacion_dinamica": {
+        "valor": 352.0,
+        "aparatos": [
+          "Cargador de celular y linterna recargable (x2)",
+          "Foco LED dormitorios y bano (2 unidades x 10W)",
+          "Foco LED sala y cocina (3 unidades x 10W)",
+          "Router Wi-Fi / ONT Fibra Optica",
+          "Laptop / Computador portatil"
+        ],
+        "wh": 806.0
+      },
+      "voraz": {
+        "valor": 347.0,
+        "aparatos": [
+          "Cargador de celular y linterna recargable (x2)",
+          "Decodificador TV / Streaming Box",
+          "Foco LED dormitorios y bano (2 unidades x 10W)",
+          "Foco LED sala y cocina (3 unidades x 10W)",
+          "Router Wi-Fi / ONT Fibra Optica",
+          "Televisor LED 43 pulgadas"
+        ],
+        "wh": 816.0
+      }
+    }
+  },
+  "agua": {
+    "cantones": 221,
+    "provincias": {
+      "Orellana": 57.0,
+      "Manabí": 61.1,
+      "Esmeraldas": 63.1,
+      "Los Ríos": 64.0,
+      "Sucumbíos": 66.1,
+      "Morona Santiago": 69.7,
+      "Bolívar": 73.4,
+      "Santo Domingo de los Tsáchilas": 74.3,
+      "Pastaza": 76.9,
+      "Napo": 77.6,
+      "Zamora Chinchipe": 77.9,
+      "Guayas": 84.3,
+      "Cañar": 87.6,
+      "Galápagos": 87.8,
+      "Cotopaxi": 88.2,
+      "Loja": 88.3,
+      "El Oro": 90.4,
+      "Chimborazo": 91.4,
+      "Santa Elena": 92.1,
+      "Carchi": 93.9,
+      "Azuay": 95.2,
+      "Imbabura": 95.4,
+      "Tungurahua": 97.1,
+      "Pichincha": 98.2
+    },
+    "red_publica_nacional_pct": 84.1,
+    "hogares_sin_red": 825852,
+    "hogares_total": 5188827,
+    "estadisticas_cantones": {
+      "count": 221.0,
+      "mean": 74.91,
+      "std": 19.29,
+      "min": 19.36,
+      "25%": 65.41,
+      "50%": 78.22,
+      "75%": 91.03,
+      "max": 99.07
+    },
+    "cantones_por_nivel": {
+      "Alto (≥90 %)": 59,
+      "Bajo (50-75 %)": 64,
+      "Crítico (<50 %)": 28,
+      "Medio (75-90 %)": 70
+    },
+    "hogares_sin_red_por_nivel": {
+      "Alto (≥90 %)": 123041,
+      "Bajo (50-75 %)": 268772,
+      "Crítico (<50 %)": 234676,
+      "Medio (75-90 %)": 199363
+    },
+    "niveles_por_region": {
+      "Amazonía": {
+        "Alto (≥90 %)": 1,
+        "Bajo (50-75 %)": 17,
+        "Crítico (<50 %)": 5,
+        "Medio (75-90 %)": 18
+      },
+      "Costa": {
+        "Alto (≥90 %)": 11,
+        "Bajo (50-75 %)": 33,
+        "Crítico (<50 %)": 23,
+        "Medio (75-90 %)": 19
+      },
+      "Insular": {
+        "Alto (≥90 %)": 1,
+        "Bajo (50-75 %)": 0,
+        "Crítico (<50 %)": 0,
+        "Medio (75-90 %)": 2
+      },
+      "Sierra": {
+        "Alto (≥90 %)": 46,
+        "Bajo (50-75 %)": 14,
+        "Crítico (<50 %)": 0,
+        "Medio (75-90 %)": 31
+      }
+    },
+    "provincia_menor": {
+      "provincia": "Orellana",
+      "pct": 57.0
+    },
+    "provincia_mayor": {
+      "provincia": "Pichincha",
+      "pct": 98.2
+    },
+    "peores_cantones": [
+      {
+        "canton": "Olmedo",
+        "provincia": "Manabí",
+        "red_publica_pct": 19.36,
+        "hogares_sin_red": 2589
+      },
+      {
+        "canton": "Taisha",
+        "provincia": "Morona Santiago",
+        "red_publica_pct": 20.9,
+        "hogares_sin_red": 4410
+      },
+      {
+        "canton": "Paján",
+        "provincia": "Manabí",
+        "red_publica_pct": 22.26,
+        "hogares_sin_red": 10702
+      },
+      {
+        "canton": "Flavio Alfaro",
+        "provincia": "Manabí",
+        "red_publica_pct": 27.91,
+        "hogares_sin_red": 6148
+      },
+      {
+        "canton": "Pichincha",
+        "provincia": "Manabí",
+        "red_publica_pct": 28.73,
+        "hogares_sin_red": 6599
+      },
+      {
+        "canton": "Alfredo Baquerizo Moreno (Jujan)",
+        "provincia": "Guayas",
+        "red_publica_pct": 28.78,
+        "hogares_sin_red": 6000
+      },
+      {
+        "canton": "Eloy Alfaro",
+        "provincia": "Esmeraldas",
+        "red_publica_pct": 29.46,
+        "hogares_sin_red": 9368
+      },
+      {
+        "canton": "Valencia",
+        "provincia": "Los Ríos",
+        "red_publica_pct": 29.67,
+        "hogares_sin_red": 10763
+      },
+      {
+        "canton": "24 de Mayo",
+        "provincia": "Manabí",
+        "red_publica_pct": 31.24,
+        "hogares_sin_red": 6843
+      },
+      {
+        "canton": "Salitre",
+        "provincia": "Guayas",
+        "red_publica_pct": 32.74,
+        "hogares_sin_red": 13103
+      },
+      {
+        "canton": "Muisne",
+        "provincia": "Esmeraldas",
+        "red_publica_pct": 33.78,
+        "hogares_sin_red": 7525
+      },
+      {
+        "canton": "Bolívar",
+        "provincia": "Manabí",
+        "red_publica_pct": 34.35,
+        "hogares_sin_red": 8431
+      },
+      {
+        "canton": "Montecristi",
+        "provincia": "Manabí",
+        "red_publica_pct": 34.89,
+        "hogares_sin_red": 19187
+      },
+      {
+        "canton": "Palenque",
+        "provincia": "Los Ríos",
+        "red_publica_pct": 37.25,
+        "hogares_sin_red": 4900
+      },
+      {
+        "canton": "Putumayo",
+        "provincia": "Sucumbíos",
+        "red_publica_pct": 38.31,
+        "hogares_sin_red": 1569
+      }
+    ],
+    "correlacion_hogares_acceso": 0.03,
+    "racionamiento": {
+      "cantones": 25,
+      "poblacion": 1109795,
+      "peor": {
+        "canton": "Jaramijó",
+        "provincia": "Manabí",
+        "horas_sin_servicio_mes": 704.0,
+        "pct_tiempo_con_servicio": 2.2
+      },
+      "mediana_horas_sin_servicio": 552.0
+    },
+    "continuidad_regiones": {
+      "Costa": 3.8,
+      "Sierra": 1.1,
+      "Amazonía": 0.8,
+      "Galápagos": 15.3
+    }
+  },
+  "figuras": [
+    "01_horas_corte_2024.png",
+    "02_curva_horaria_cortes.png",
+    "03_horas_desconexion_2025.png",
+    "04_perdidas_distribuidoras_2025.png",
+    "05_importaciones_2025.png",
+    "06_consumo_aparatos.png",
+    "07_autonomia_respaldo.png",
+    "08_acceso_agua_provincias.png",
+    "09_cantones_menor_acceso.png",
+    "10_distribucion_cantones.png",
+    "11_racionamiento_agua_2024.png",
+    "12_continuidad_regiones.png"
+  ],
+  "datos": {
+    "tablas_limpias": 16,
+    "filas_crudas": 824,
+    "filas_limpias": 1117
+  }
+}

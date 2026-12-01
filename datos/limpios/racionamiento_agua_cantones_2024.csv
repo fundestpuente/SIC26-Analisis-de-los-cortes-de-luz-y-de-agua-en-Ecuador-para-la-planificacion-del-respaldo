@@ -1,0 +1,26 @@
+provincia,canton,horas_servicio_dia,dias_racionamiento_mes,horas_sin_servicio_mes,pct_tiempo_con_servicio,consumo_m3_mes,poblacion,fuente
+Manabí,Jaramijó,8.0,2.0,704.0,2.2,6.74,23848.0,INEC - BDD Datos Abiertos APA GADM 2024
+Guayas,Salitre,8.0,3.0,696.0,3.3,12.0,24550.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,Puerto López,4.0,10.0,680.0,5.6,9.1,11868.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,Jipijapa,12.0,4.0,672.0,6.7,8.2,57478.0,INEC - BDD Datos Abiertos APA GADM 2024
+Galápagos,Santa Cruz,2.0,30.0,660.0,8.3,15.0,13385.0,INEC - BDD Datos Abiertos APA GADM 2024
+Loja,Paltas,3.0,30.0,630.0,12.5,8.58,11364.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,Montecristi,6.0,15.0,630.0,12.5,10.0,69610.0,INEC - BDD Datos Abiertos APA GADM 2024
+Guayas,Durán,12.0,8.0,624.0,13.3,20.0,212350.0,INEC - BDD Datos Abiertos APA GADM 2024
+El Oro,Huaquillas,20.0,5.0,620.0,13.9,13.0,42813.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,Olmedo,5.0,21.0,615.0,14.6,8.0,2334.0,INEC - BDD Datos Abiertos APA GADM 2024
+Loja,Celica,11.0,10.0,610.0,15.3,15.0,5580.0,INEC - BDD Datos Abiertos APA GADM 2024
+Guayas,Balzar,8.0,18.0,576.0,20.0,15.0,37610.0,INEC - BDD Datos Abiertos APA GADM 2024
+Tungurahua,San Pedro de Pelileo,24.0,7.0,552.0,23.3,20.0,18576.0,INEC - BDD Datos Abiertos APA GADM 2024
+Chimborazo,Penipe,24.0,7.0,552.0,23.3,9.93,2520.0,INEC - BDD Datos Abiertos APA GADM 2024
+Esmeraldas,Eloy Alfaro,6.0,28.0,552.0,23.3,15.0,5400.0,INEC - BDD Datos Abiertos APA GADM 2024
+Esmeraldas,Muisne,6.0,30.0,540.0,25.0,10.0,18000.0,INEC - BDD Datos Abiertos APA GADM 2024
+Esmeraldas,Esmeraldas,14.0,15.0,510.0,29.2,12.0,179684.0,INEC - BDD Datos Abiertos APA GADM 2024
+Galápagos,Isabela,7.0,30.0,510.0,29.2,20.0,3456.0,INEC - BDD Datos Abiertos APA GADM 2024
+Esmeraldas,Rioverde,14.0,15.0,510.0,29.2,12.0,3244.0,INEC - BDD Datos Abiertos APA GADM 2024
+Esmeraldas,Atacames,14.0,15.0,510.0,29.2,25.0,38676.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,El Carmen,8.0,30.0,480.0,33.3,15.0,38553.0,INEC - BDD Datos Abiertos APA GADM 2024
+Manabí,Manta,13.81,17.9,472.80100000000004,34.3,13.85,255744.0,INEC - BDD Datos Abiertos APA GADM 2024
+Sucumbíos,Cuyabeno,12.0,30.0,360.0,50.0,36.0,10000.0,INEC - BDD Datos Abiertos APA GADM 2024
+Loja,Macará,14.0,30.0,300.0,58.3,19.18,14240.0,INEC - BDD Datos Abiertos APA GADM 2024
+Guayas,Isidro Ayora,14.0,30.0,300.0,58.3,10.0,8912.0,INEC - BDD Datos Abiertos APA GADM 2024

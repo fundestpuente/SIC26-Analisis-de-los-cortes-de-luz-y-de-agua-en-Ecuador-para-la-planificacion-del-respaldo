@@ -1,0 +1,18 @@
+tipo_tarifa,region,kwh_min,kwh_max,precio_usd_kwh,cargo_fijo_usd,descripcion,fuente
+Cargo_Fijo,Nacional,0,inf,0.0,1.414,Cargo fijo mensual de comercialización residencial SPEE,ARCONEL - Pliego Tarifario SPEE
+Tarifa_Dignidad,Sierra_Amazonia_Insular,1,110.0,0.04,0.0,"Subsidio Tarifa de la Dignidad hasta 110 kWh/mes en Sierra, Amazonía e Insular",ARCONEL - Pliego Tarifario SPEE
+Tarifa_Dignidad,Costa,1,130.0,0.04,0.0,Subsidio Tarifa de la Dignidad hasta 130 kWh/mes en Región Costa,ARCONEL - Pliego Tarifario SPEE
+Incentivo_PEC,Nacional,1,80.0,0.0,0.0,Incentivo Programa de Cocción Eficiente (PEC) hasta 80 kWh/mes para cocina de inducción,ARCONEL - Pliego Tarifario SPEE (Sec. 4.3.2)
+Residencial_Bloque,Nacional,1,50.0,0.091,0.0,Bloque residencial 1 a 50 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,51,100.0,0.093,0.0,Bloque residencial 51 a 100 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,101,150.0,0.095,0.0,Bloque residencial 101 a 150 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,151,200.0,0.097,0.0,Bloque residencial 151 a 200 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,201,250.0,0.099,0.0,Bloque residencial 201 a 250 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,251,300.0,0.101,0.0,Bloque residencial 251 a 300 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,301,350.0,0.103,0.0,Bloque residencial 301 a 350 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,351,500.0,0.105,0.0,Bloque residencial 351 a 500 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,501,700.0,0.1285,0.0,Bloque residencial 501 a 700 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,701,1000.0,0.145,0.0,Bloque residencial 701 a 1000 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,1001,1500.0,0.1709,0.0,Bloque residencial 1001 a 1500 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,1501,2500.0,0.2752,0.0,Bloque residencial 1501 a 2500 kWh/mes,ARCONEL - Pliego Tarifario SPEE
+Residencial_Bloque,Nacional,2501,inf,0.436,0.0,Bloque residencial superior a 2500 kWh/mes,ARCONEL - Pliego Tarifario SPEE
