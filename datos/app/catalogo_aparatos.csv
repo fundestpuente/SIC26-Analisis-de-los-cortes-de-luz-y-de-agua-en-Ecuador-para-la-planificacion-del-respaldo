@@ -1,0 +1,40 @@
+id,nombre,categoria,potencia_w,consumo_wh_hora,horas_dia_sugeridas,prioridad_sugerida,factor_arranque,nombre_en_fuente,fuente,ambiente
+refri,Refrigeradora con congelador,Cocina,200.0,90,24.0,Esencial,3.0,Heladera con freezer,ENRE,Cocina
+refri_inv,Refrigeradora inverter,Cocina,200.0,35,24.0,Esencial,1.5,Heladera con freezer - Inverter,ENRE,Cocina
+congelador,Congelador (freezer),Cocina,250.0,113,24.0,Importante,3.0,Freezer,ENRE,Cocina
+microondas,Microondas,Cocina,800.0,640,0.3,Prescindible,1.0,Microondas,ENRE,Cocina
+licuadora,Licuadora,Cocina,600.0,600,0.2,Prescindible,1.5,Licuadora de mano o de pie,ENRE,Cocina
+cafetera,Cafetera eléctrica,Cocina,900.0,900,0.3,Prescindible,1.0,Cafetera de filtro eléctrica,ENRE,Cocina
+hervidor,Hervidor eléctrico 1.7 L,Cocina,2000.0,2000,0.2,Prescindible,1.0,Pava eléctrica de 1.7 litros,ENRE,Cocina
+tostadora,Tostadora,Cocina,950.0,950,0.1,Prescindible,1.0,Tostadora,ENRE,Cocina
+horno,Horno eléctrico 25-30 L,Cocina,1500.0,750,0.5,Prescindible,1.0,Horno eléctrico de 25 a 30 litros c/termostato,ENRE,Cocina
+cocina_190,Cocina eléctrica (1 hornilla 190 mm),Cocina,2000.0,2000,1.0,Importante,1.0,Anafe resistivo con hornalla de 190 mm de diámetro,ENRE,Cocina
+cocina_vitro,Cocina vitrocerámica (1 zona 175 mm),Cocina,1500.0,1500,1.0,Importante,1.0,Anafe vitrocerámica con hornalla de 175 mm de diámetro,ENRE,Cocina
+foco_led9,Foco LED 9 W,Iluminación,9.0,9,6.0,Esencial,1.0,Lámpara LED de 9 W,ENRE,Sala
+foco_led11,Foco LED 11 W,Iluminación,11.0,11,6.0,Esencial,1.0,Lámpara LED de 11 W,ENRE,Sala
+foco_ahorrador,Foco ahorrador 20 W,Iluminación,20.0,20,6.0,Importante,1.0,Lámpara de bajo consumo de 20W,ENRE,Sala
+tubo36,Tubo fluorescente 36 W,Iluminación,36.0,36,8.0,Importante,1.0,Tubo fluorescente de 36 W,ENRE,Sala
+router,Router / módem wifi,Tecnología,12.0,12,24.0,Esencial,1.0,Adaptador típico 12 V / 1 A (estimación del equipo),EQUIPO,Sala
+celular,Cargador de celular,Tecnología,5.0,5,3.0,Esencial,1.0,Cargador de celular genérico,ENRE,Dormitorio
+laptop,Laptop,Tecnología,22.0,22,8.0,Esencial,1.0,Notebook,ENRE,Dormitorio
+pc,Computadora de escritorio (CPU),Tecnología,200.0,200,6.0,Importante,1.0,Computadora (sólo la CPU),ENRE,Dormitorio
+monitor,Monitor LED 19 pulgadas,Tecnología,22.0,22,6.0,Importante,1.0,Monitor LED de 19,ENRE,Dormitorio
+tv_24,Televisor LED 24 pulgadas,Entretenimiento,40.0,40,4.0,Prescindible,1.0,Televisor LED 24,ENRE,Sala
+tv_32_50,Televisor LED 32 a 50 pulgadas,Entretenimiento,90.0,90,5.0,Importante,1.0,Televisor LED 32 a 50,ENRE,Sala
+tv_40,Televisor LED 40 pulgadas (gama alta),Entretenimiento,180.0,180,5.0,Prescindible,1.0,Televisor LED de 40,ENRE,Sala
+sonido,Equipo de sonido,Entretenimiento,60.0,60,2.0,Prescindible,1.0,Minicomponentes,ENRE,Sala
+vent_pie,Ventilador de pie,Clima,90.0,90,8.0,Importante,1.5,Ventilador de pie,ENRE,Dormitorio
+vent_techo,Ventilador de techo,Clima,60.0,60,8.0,Importante,1.5,Ventilador de techo,ENRE,Dormitorio
+aire_9k_inv,Aire acondicionado inverter (2200 frigorías),Clima,877.5,658,6.0,Prescindible,1.5,Aire acondicionado de 2200 frigorías F/C - Inverter,ENRE,Dormitorio
+aire_9k,Aire acondicionado convencional (2200 frigorías),Clima,1350.0,1013,6.0,Prescindible,3.0,Aire acondicionado de 2200 frigorías F/C,ENRE,Dormitorio
+aire_12k_inv,Aire acondicionado inverter (3500 frigorías),Clima,1397.5,1048,6.0,Prescindible,1.5,Aire acondicionado de 3500 frigorías F/C - Inverter,ENRE,Dormitorio
+lavadora,Lavadora automática 5 kg,Lavado,500.0,175,1.0,Prescindible,3.0,Lavarropas automático de 5 kg,ENRE,Lavandería
+plancha,Plancha de ropa,Lavado,1500.0,750,0.5,Prescindible,1.0,Plancha,ENRE,Lavandería
+secadora,Secadora de ropa (calor),Lavado,950.0,950,1.0,Prescindible,2.0,Secarropas a calor,ENRE,Lavandería
+bomba_05,Bomba de agua 1/2 HP,Agua,380.0,380,1.0,Esencial,3.0,Bomba de agua de 1/2 HP,ENRE,Patio y agua
+bomba_075,Bomba de agua 3/4 HP,Agua,570.0,570,1.0,Importante,3.0,Bomba de agua de 3/4 HP,ENRE,Patio y agua
+calefon,Calefón / termotanque eléctrico,Agua,1500.0,1500,1.0,Prescindible,1.0,Termotanque eléctrico c/termostato,ENRE,Baño
+secador_pelo,Secador de cabello,Cuidado personal,2000.0,2000,0.2,Prescindible,1.0,Secador de cabellos,ENRE,Baño
+plancha_pelo,Plancha de cabello,Cuidado personal,40.0,40,0.3,Prescindible,1.0,Planchita de pelo o buclera,ENRE,Baño
+aspiradora,Aspiradora,Limpieza,1200.0,1200,0.3,Prescindible,1.5,Aspiradora,ENRE,Lavandería
+extractor,Extractor de aire (cocina/baño),Clima,20.0,20,2.0,Prescindible,1.0,Extractor de aire para cocina o baño - 200 m3/hora,ENRE,Cocina
