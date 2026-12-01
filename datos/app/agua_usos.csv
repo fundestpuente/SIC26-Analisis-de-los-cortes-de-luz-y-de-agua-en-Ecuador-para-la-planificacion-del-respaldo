@@ -1,0 +1,6 @@
+id,uso,litros_persona_dia,prioridad,icono,nota,fuente_url
+beber,Beber,3,Esencial,🥤,"Esfera: 2.5 a 3 L/día; depende del clima y la persona",https://paho.org/sites/default/files/2019-12/Nota-tecnica-sobre-agua-saneamiento-higiene-08.pdf
+cocinar,Cocinar,4.5,Esencial,🍲,"Esfera: 3 a 6 L/día (punto medio)",https://paho.org/sites/default/files/2019-12/Nota-tecnica-sobre-agua-saneamiento-higiene-08.pdf
+higiene,Higiene personal,4,Importante,🧼,"Esfera: 2 a 6 L/día (punto medio)",https://paho.org/sites/default/files/2019-12/Nota-tecnica-sobre-agua-saneamiento-higiene-08.pdf
+ropa,Lavar ropa,5,Prescindible,👕,"4 a 6 L/día por persona a mediano plazo (punto medio)",https://testwebqa.cndh.org.mx/sites/default/files/doc/OtrosDocumentos/Doc_2016_046.pdf
+inodoro,Descarga de inodoro,70,Importante,🚽,"OPS: la descarga de inodoros requiere hasta 70 L por persona al día",https://www.anesapa.org/data/files/opsguia9.pdf

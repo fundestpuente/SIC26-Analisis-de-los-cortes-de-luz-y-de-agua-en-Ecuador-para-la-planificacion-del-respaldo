@@ -1,0 +1,6 @@
+id,nombre,litros_persona_dia,descripcion,fuente,fuente_url
+supervivencia,Supervivencia,15,"Mínimo para beber, cocinar e higiene básica en emergencias (rango 7.5 a 15 L)",Proyecto Esfera (OPS),https://paho.org/sites/default/files/2019-12/Nota-tecnica-sobre-agua-saneamiento-higiene-08.pdf
+minimo,Mínimo aceptable,20,Acceso básico; con 20 a 25 L surgen preocupaciones sanitarias,OMS (Howard y Bartram),https://www.who.int/publications/i/item/9789240015241
+basico,Necesidades básicas,50,Cubre la mayoría de necesidades básicas (rango OMS 50 a 100 L),OMS / ONU,https://static.un.org/spanish/waterforlifedecade/pdf/facts_and_figures_human_right_to_water_spa.pdf
+optimo,Cómodo,100,Cubre todas las necesidades y evita la mayor parte de problemas de salud,OMS / ONU,https://static.un.org/spanish/waterforlifedecade/pdf/facts_and_figures_human_right_to_water_spa.pdf
+habitual,Como siempre (Quito),160,Dotación que asegura Epmaps por habitante; en verano llega a 240 L,Epmaps vía Primicias,https://primicias.ec/noticias/quito/cortes-agua-epmaps-calderon-conocoto-plantas
