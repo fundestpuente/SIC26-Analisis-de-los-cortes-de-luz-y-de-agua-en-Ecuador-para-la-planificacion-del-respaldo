@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro" data-dominio="luz" data-movimiento="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WattPlan · Prepárate para el próximo corte de luz y de agua</title>
+  <meta name="description" content="WattPlan calcula el respaldo eléctrico y la reserva de agua de tu hogar con datos oficiales de Ecuador. Hecho en Python.">
+  <meta name="theme-color" content="#0A0F1E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"%3E%3Cdefs%3E%3ClinearGradient id="f-g" x1="18" y1="8" x2="46" y2="58" gradientUnits="userSpaceOnUse"%3E%3Cstop offset="0" stop-color="#FFC234"/%3E%3Cstop offset=".5" stop-color="#FF8A1F"/%3E%3Cstop offset=".5" stop-color="#38BDF8"/%3E%3Cstop offset="1" stop-color="#22D3EE"/%3E%3C/linearGradient%3E%3ClinearGradient id="f-t" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse"%3E%3Cstop offset="0" stop-color="#141D35"/%3E%3Cstop offset="1" stop-color="#0A0F1E"/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width="64" height="64" rx="17" fill="url%28#f-t%29"/%3E%3Crect x=".75" y=".75" width="62.5" height="62.5" rx="16.25" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="1.5"/%3E%3Cpath d="M32 7.5C32 7.5 13.5 27.5 13.5 40.2A18.5 18.5 0 0 0 50.5 40.2C50.5 27.5 32 7.5 32 7.5Z" fill="url%28#f-g%29"/%3E%3Cpath d="M35.6 21.5 23.8 40.6h8.3l-3 14 12.6-20.4h-8.4l2.3-12.7Z" fill="#0A0F1E"/%3E%3Cpath d="M19.8 37.5c.2-4.6 3.4-10.2 6.6-14.4" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <script>
+    // Aplica tema, sección y movimiento guardados antes de pintar (evita parpadeo).
+    try {
+      const e = JSON.parse(localStorage.getItem("wattplan") || "{}");
+      const r = document.documentElement;
+      if (e.tema) r.dataset.tema = e.tema;
+      if (e.movimiento) r.dataset.movimiento = e.movimiento;
+      const h = location.hash || "";
+      r.dataset.dominio = h.startsWith("#/agua") ? "agua" : (h.startsWith("#/luz") || !e.dominio ? "luz" : e.dominio);
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches && !e.movimiento) r.dataset.movimiento = "no";
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <canvas id="fondo" aria-hidden="true"></canvas>
+  <div class="fondo-velo" aria-hidden="true"></div>
+
+  <header class="barra" id="barra">
+    <div class="barra-in">
+      <a class="marca" href="#/" aria-label="WattPlan, inicio">
+        <span class="marca-icono" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><linearGradient id="wpc" x1="24" y1="14" x2="96" y2="106" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#2563EB"/></linearGradient><linearGradient id="wpa" x1="84" y1="2" x2="50" y2="98" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC234"/><stop offset="1" stop-color="#FF6A1A"/></linearGradient><clipPath id="wpz"><rect x="44" y="0" width="76" height="40"/></clipPath><mask id="wpm" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120"><rect width="120" height="120" fill="#fff"/><path clip-path="url(#wpz)" d="M86 2 49 62h18L56 96 92 46H72L86 2Z" fill="#000" stroke="#000" stroke-width="10" stroke-linejoin="round"/></mask></defs><path d="M58 16C58 16 26 50 26 72a32 32 0 0 0 64 0C90 50 58 16 58 16Z" fill="none" stroke="url(#wpc)" stroke-width="12.5" stroke-linejoin="round" mask="url(#wpm)"/><path d="M86 2 49 62h18L56 96 92 46H72L86 2Z" fill="url(#wpa)" stroke="url(#wpa)" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <span class="marca-texto"><b>Watt<span class="marca-plan">Plan</span></b><small id="marca-sub">Luz · prepárate para el apagón</small></span>
+      </a>
+
+      <div class="interruptor" role="tablist" aria-label="Sección">
+        <span class="interruptor-pulgar" aria-hidden="true"></span>
+        <button role="tab" data-ir="luz" class="interruptor-op" aria-selected="true"><i data-icono="rayo"></i><span>Luz</span></button>
+        <button role="tab" data-ir="agua" class="interruptor-op" aria-selected="false"><i data-icono="gota"></i><span>Agua</span></button>
+      </div>
+
+      <div class="acciones">
+        <button class="btn-icono" id="btn-tema" title="Cambiar a modo claro" aria-label="Cambiar tema"><i data-icono="luna"></i></button>
+        <button class="btn-icono" id="btn-movimiento" title="Pausar animaciones" aria-label="Pausar animaciones"><i data-icono="pausa"></i></button>
+        <button class="btn-icono" id="btn-tour" title="Ver el recorrido" aria-label="Ver el recorrido"><i data-icono="ayuda"></i></button>
+        <button class="btn-icono ocultar-movil" id="btn-presentar" title="Pantalla completa para el pitch" aria-label="Pantalla completa"><i data-icono="expandir"></i></button>
+      </div>
+    </div>
+    <nav class="subnav" id="subnav" aria-label="Pasos"></nav>
+  </header>
+
+  <main id="vista" class="vista" tabindex="-1"></main>
+
+  <footer class="pie">
+    <div class="pie-in">
+      <span><b>WattPlan</b> · Samsung Innovation Campus</span>
+      <span>Hecho en Python · Datos oficiales con su fuente</span>
+    </div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="tour" id="tour" hidden>
+    <div class="tour-hueco" id="tour-hueco"></div>
+    <div class="tour-caja" id="tour-caja" role="dialog" aria-modal="true" aria-labelledby="tour-titulo"></div>
+  </div>
+
+  <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

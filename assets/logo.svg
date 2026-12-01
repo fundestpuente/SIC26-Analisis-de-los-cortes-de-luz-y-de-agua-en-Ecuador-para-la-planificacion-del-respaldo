@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="wpc" x1="24" y1="14" x2="96" y2="106" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+    <linearGradient id="wpa" x1="84" y1="2" x2="50" y2="98" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC234"/><stop offset="1" stop-color="#FF6A1A"/></linearGradient>
+    <clipPath id="wpz"><rect x="44" y="0" width="76" height="40"/></clipPath>
+    <mask id="wpm" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+      <rect width="120" height="120" fill="#fff"/>
+      <path clip-path="url(#wpz)" d="M86 2 49 62h18L56 96 92 46H72L86 2Z" fill="#000" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <path d="M58 16C58 16 26 50 26 72a32 32 0 0 0 64 0C90 50 58 16 58 16Z" fill="none" stroke="url(#wpc)" stroke-width="12.5" stroke-linejoin="round" mask="url(#wpm)"/>
+  <path d="M86 2 49 62h18L56 96 92 46H72L86 2Z" fill="url(#wpa)" stroke="url(#wpa)" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
