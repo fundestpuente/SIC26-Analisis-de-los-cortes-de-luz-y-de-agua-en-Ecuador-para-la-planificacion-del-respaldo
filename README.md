@@ -60,6 +60,7 @@ para construir una herramienta en Python que calcule el respaldo energético y l
         │   python -m analisis.limpieza      → pandas: renombrar, tipar, quitar totales, validar
         ▼
 🧹 datos/limpios/     16 tablas limpias + bitácora de limpieza
+        │   notebooks/analisis_cortes_luz_agua.ipynb → análisis paso a paso
         │   python -m analisis.exploracion   → estadística y 12 figuras con matplotlib
         ▼
 📊 resultados/        figuras + resumen.json
@@ -80,7 +81,8 @@ para construir una herramienta en Python que calcule el respaldo energético y l
 | 🗺️ | **Orellana (57 %), Manabí (61 %) y Esmeraldas (63 %)** son las provincias con menos agua por red |
 | 🚰 | **25 cantones** racionaron el agua en 2024; en el cantón típico faltó 552 de las 720 horas del mes |
 
-El análisis completo, con figuras, está en [`docs/INFORME.md`](docs/INFORME.md).
+El análisis paso a paso está en el notebook [`notebooks/analisis_cortes_luz_agua.ipynb`](notebooks/analisis_cortes_luz_agua.ipynb)
+y el informe con todas las figuras en [`docs/INFORME.md`](docs/INFORME.md).
 
 ### ✅ Validación de los datos
 
@@ -117,7 +119,17 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Opcional:
+### 📓 Notebook de análisis
+
+Abre `notebooks/analisis_cortes_luz_agua.ipynb` en VS Code (extensión **Jupyter**) y elige el kernel del entorno `.venv`;
+luego **Run All**. También funciona con Jupyter Notebook:
+
+```bash
+pip install notebook
+jupyter notebook notebooks/analisis_cortes_luz_agua.ipynb
+```
+
+### ⚙️ Scripts del pipeline
 
 ```bash
 python -m analisis.limpieza      # vuelve a limpiar los datos crudos
@@ -127,19 +139,16 @@ python -m pytest -q              # ejecuta las 50 pruebas
 
 > Las tablas limpias y las figuras ya están en el repositorio; si se borran, la aplicación las vuelve a generar.
 
-## 📚 Temas del curso aplicados
+## 🛠️ Herramientas implementadas
 
-| Tema | Dónde se usa |
-|---|---|
-| 🐍 Python básico y estructuras de datos | Todo el núcleo (`wattplan_core/`) |
-| 🧱 Funciones, clausuras y clases | `Aparato`, `Hogar`, `TarifaEscalonada`, `ReservaAgua`, `Reporte` |
-| 🔢 Ordenamiento | `merge_sort`, `quick_sort` e `insertion_sort` hechos a mano |
-| 🔎 Búsqueda y resolución de problemas | Búsqueda binaria del bloque de tarifa; mochila 0/1 dinámica y voraz |
-| 🧹 Limpieza de datos | `rename`, `to_numeric`, `to_datetime`, `str.extract` con regex, `melt`, `merge` |
-| 📐 Estadística | `groupby`, `pivot_table`, `describe`, `crosstab`, correlación con NumPy |
-| 📊 Visualización | 12 figuras con matplotlib |
-| 🌐 Desarrollo web | Flask (API JSON) y ReportLab (PDF) |
-| 🧪 Pruebas | 50 pruebas automáticas con pytest |
+- **Lenguaje:** Python 3.10+
+- **Análisis de datos:** `pandas`, `numpy`
+- **Visualización:** `matplotlib` (figuras del análisis) y gráficos SVG propios en la aplicación
+- **Aplicación web:** `Flask` (API en JSON), HTML, CSS y JavaScript
+- **Reportes:** `reportlab` (planes del hogar en PDF)
+- **Pruebas:** `pytest` (50 pruebas automáticas)
+- **Lectura de Excel:** `openpyxl`
+- **Otras herramientas:** Jupyter Notebook / VS Code, Git + GitHub
 
 ## 🗂️ Estructura del repositorio
 
@@ -148,6 +157,9 @@ python -m pytest -q              # ejecuta las 50 pruebas
 ├── 🐍 app.py                     Servidor Flask: página, API JSON y PDF
 ├── 📋 requirements.txt           Dependencias
 ├── 📖 README.md
+│
+├── 📓 notebooks/
+│   └── 📒 analisis_cortes_luz_agua.ipynb   Análisis paso a paso
 │
 ├── 🧪 analisis/                  Pipeline de datos
 │   ├── 🧹 limpieza.py            Datos crudos → tablas limpias
@@ -216,6 +228,18 @@ Detalle y enlaces en [`docs/FUENTES.md`](docs/FUENTES.md).
 | Fernando Oliva |
 | Alexander Colta Anrango |
 | César Vallejo |
+
+## 🌱 Impacto del proyecto
+
+Este proyecto permite que los hogares ecuatorianos dejen de improvisar ante los cortes de luz y de agua y tomen
+decisiones respaldadas en datos oficiales. Al saber qué batería o generador necesitan, qué aparatos conectar primero
+y cuánta agua guardar según su cantón, las familias protegen lo esencial: equipos médicos, estudio, trabajo desde casa,
+alimentos e higiene.
+
+- **Social:** reduce el riesgo de quedarse sin luz ni agua, sobre todo en los cantones con menos acceso a la red pública.
+- **Económico:** evita comprar equipos de respaldo más grandes de lo necesario y muestra cuánto cuesta cada aparato en la planilla.
+- **Ambiental:** promueve el ahorro de energía y de agua, y advierte sobre el uso seguro de generadores.
+- **Transparencia:** reúne en un solo lugar datos públicos que hoy están dispersos, cada uno con su fuente verificable.
 
 <div align="center">
 
