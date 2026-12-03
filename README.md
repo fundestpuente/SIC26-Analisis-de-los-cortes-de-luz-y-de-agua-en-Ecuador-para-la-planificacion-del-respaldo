@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡💧 WattPlan
+# ⚡ WattPlan 💧
 
 ### Análisis de los cortes de luz y de agua en Ecuador para la planificación del respaldo energético e hídrico de los hogares
 
